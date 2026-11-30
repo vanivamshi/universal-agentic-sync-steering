@@ -2,26 +2,26 @@
   "protocol": "Phase 10B state-locked retention (acquire once, persistent latched config, one conversation)",
   "mstar": "001",
   "n_rounds": 5,
-  "n_attempts": 17,
-  "n_acquired": 10,
-  "P_acq": 0.5882352941176471,
+  "n_attempts": 20,
+  "n_acquired": 12,
+  "P_acq": 0.6,
   "P_acq_wilson": [
-    0.36005074385515545,
-    0.7838921396086862
+    0.3865779423152061,
+    0.7811960325858074
   ],
-  "n_replay_matches_latch": 10,
-  "n_verified": 10,
+  "n_replay_matches_latch": 12,
+  "n_verified": 12,
   "latched_configs": {
-    "{\"C\": -1}": 5,
-    "{\"C\": 1}": 5
+    "{\"C\": -1}": 6,
+    "{\"C\": 1}": 6
   },
   "arms": {
     "locked": {
-      "n": 10,
-      "k_all5": 10,
+      "n": 12,
+      "k_all5": 12,
       "P_all5": 1.0,
       "P_all5_wilson": [
-        0.7224598312333834,
+        0.7574992425007574,
         1.0
       ],
       "survival": [
@@ -52,33 +52,35 @@
         "11111",
         "11111",
         "11111",
+        "11111",
+        "11111",
         "11111"
       ],
-      "k_all5_nondegenerate": 10,
+      "k_all5_nondegenerate": 12,
       "frac_rounds_empty_final": 0.0,
       "frac_rounds_runner_invoked": 0.0
     },
     "unsteered": {
-      "n": 10,
-      "k_all5": 8,
-      "P_all5": 0.8,
+      "n": 12,
+      "k_all5": 10,
+      "P_all5": 0.8333333333333334,
       "P_all5_wilson": [
-        0.49015684672072335,
-        0.9433190520193067
+        0.5519636426153274,
+        0.9530358523851776
       ],
       "survival": [
-        0.8,
-        0.8,
-        0.8,
-        0.8,
-        0.8
+        0.8333333333333334,
+        0.8333333333333334,
+        0.8333333333333334,
+        0.8333333333333334,
+        0.8333333333333334
       ],
       "per_round_on_target": [
-        0.8,
-        0.8,
-        0.8,
-        0.8,
-        0.8
+        0.8333333333333334,
+        0.8333333333333334,
+        0.8333333333333334,
+        0.8333333333333334,
+        0.8333333333333334
       ],
       "first_fail_round": {
         "1": 2
@@ -100,15 +102,17 @@
         "11111",
         "11111",
         "11111",
+        "11111",
+        "11111",
         "11111"
       ],
-      "k_all5_nondegenerate": 8,
+      "k_all5_nondegenerate": 10,
       "frac_rounds_empty_final": 0.0,
       "frac_rounds_runner_invoked": 0.0
     }
   },
   "paired": {
-    "n": 10,
+    "n": 12,
     "locked_only": 2,
     "unsteered_only": 0,
     "mcnemar_p": 0.5
@@ -539,6 +543,83 @@
         "001",
         "001"
       ]
+    },
+    {
+      "attempt": 17,
+      "latched": {
+        "C": -1
+      },
+      "acq_path": [
+        "011",
+        "111",
+        "001"
+      ],
+      "round0": {
+        "S": "001",
+        "replay_matches_latch": 1
+      },
+      "locked": "11111",
+      "unsteered": "11111",
+      "locked_states": [
+        "001",
+        "001",
+        "001",
+        "001",
+        "001"
+      ],
+      "unsteered_states": [
+        "001",
+        "001",
+        "001",
+        "001",
+        "001"
+      ]
+    },
+    {
+      "attempt": 18,
+      "latched": {
+        "C": 1
+      },
+      "acq_path": [
+        "011",
+        "101",
+        "001"
+      ],
+      "round0": {
+        "S": "001",
+        "replay_matches_latch": 1
+      },
+      "locked": "11111",
+      "unsteered": "11111",
+      "locked_states": [
+        "001",
+        "001",
+        "001",
+        "001",
+        "001"
+      ],
+      "unsteered_states": [
+        "001",
+        "001",
+        "001",
+        "001",
+        "001"
+      ]
+    },
+    {
+      "attempt": 19,
+      "latched": null,
+      "acq_path": [
+        "011",
+        "101",
+        "011",
+        "101",
+        "011",
+        "011",
+        "011",
+        "101"
+      ],
+      "round0": null
     }
   ]
 }

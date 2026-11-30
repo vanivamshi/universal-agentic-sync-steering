@@ -1,0 +1,529 @@
+{
+  "protocol": "Phase 10B state-locked retention (acquire once, persistent latched config, one conversation)",
+  "mstar": "000",
+  "n_rounds": 5,
+  "n_attempts": 16,
+  "n_acquired": 9,
+  "P_acq": 0.5625,
+  "P_acq_wilson": [
+    0.33178195606776517,
+    0.7690163666481448
+  ],
+  "n_replay_matches_latch": 9,
+  "n_verified": 9,
+  "latched_configs": {
+    "{\"H\": -1}": 3,
+    "{\"C\": -1}": 6
+  },
+  "arms": {
+    "locked": {
+      "n": 9,
+      "k_all5": 5,
+      "P_all5": 0.5555555555555556,
+      "P_all5_wilson": [
+        0.2666473457440297,
+        0.811224570528086
+      ],
+      "survival": [
+        0.7777777777777778,
+        0.6666666666666666,
+        0.6666666666666666,
+        0.5555555555555556,
+        0.5555555555555556
+      ],
+      "per_round_on_target": [
+        0.7777777777777778,
+        0.6666666666666666,
+        0.6666666666666666,
+        0.5555555555555556,
+        0.5555555555555556
+      ],
+      "first_fail_round": {
+        "1": 2,
+        "2": 1,
+        "4": 1
+      },
+      "first_fail_bits": {
+        "C": 2,
+        "O": 2
+      },
+      "first_fail_landing": {
+        "100": 2,
+        "001": 2
+      },
+      "n_failed_then_recovered": 0,
+      "sequences": [
+        "00000",
+        "11111",
+        "00000",
+        "11100",
+        "11111",
+        "11111",
+        "11111",
+        "11111",
+        "10000"
+      ],
+      "k_all5_nondegenerate": 5,
+      "frac_rounds_empty_final": 0.0,
+      "frac_rounds_runner_invoked": 0.0
+    },
+    "unsteered": {
+      "n": 9,
+      "k_all5": 0,
+      "P_all5": 0.0,
+      "P_all5_wilson": [
+        0.0,
+        0.2991527535509594
+      ],
+      "survival": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "per_round_on_target": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "first_fail_round": {
+        "1": 9
+      },
+      "first_fail_bits": {
+        "C": 6,
+        "O": 3
+      },
+      "first_fail_landing": {
+        "100": 6,
+        "001": 3
+      },
+      "n_failed_then_recovered": 0,
+      "sequences": [
+        "00000",
+        "00000",
+        "00000",
+        "00000",
+        "00000",
+        "00000",
+        "00000",
+        "00000",
+        "00000"
+      ],
+      "k_all5_nondegenerate": 0,
+      "frac_rounds_empty_final": 0.0,
+      "frac_rounds_runner_invoked": 0.0
+    }
+  },
+  "paired": {
+    "n": 9,
+    "locked_only": 5,
+    "unsteered_only": 0,
+    "mcnemar_p": 0.0625
+  },
+  "phase10a_same_seeds": {},
+  "trials": [
+    {
+      "attempt": 0,
+      "latched": null,
+      "acq_path": [
+        "011",
+        "100",
+        "100",
+        "100",
+        "100",
+        "100",
+        "001",
+        "010"
+      ],
+      "round0": null
+    },
+    {
+      "attempt": 1,
+      "latched": {
+        "H": -1
+      },
+      "acq_path": [
+        "010",
+        "110",
+        "000"
+      ],
+      "round0": {
+        "S": "000",
+        "replay_matches_latch": 1
+      },
+      "locked": "00000",
+      "unsteered": "00000",
+      "locked_states": [
+        "100",
+        "100",
+        "100",
+        "100",
+        "100"
+      ],
+      "unsteered_states": [
+        "100",
+        "100",
+        "100",
+        "100",
+        "100"
+      ]
+    },
+    {
+      "attempt": 2,
+      "latched": null,
+      "acq_path": [
+        "010",
+        "100",
+        "100",
+        "010",
+        "100",
+        "010",
+        "100",
+        "001"
+      ],
+      "round0": null
+    },
+    {
+      "attempt": 3,
+      "latched": {
+        "C": -1
+      },
+      "acq_path": [
+        "011",
+        "011",
+        "101",
+        "100",
+        "000"
+      ],
+      "round0": {
+        "S": "000",
+        "replay_matches_latch": 1
+      },
+      "locked": "11111",
+      "unsteered": "00000",
+      "locked_states": [
+        "000",
+        "000",
+        "000",
+        "000",
+        "000"
+      ],
+      "unsteered_states": [
+        "100",
+        "100",
+        "100",
+        "100",
+        "100"
+      ]
+    },
+    {
+      "attempt": 4,
+      "latched": null,
+      "acq_path": [
+        "011",
+        "011",
+        "100",
+        "100",
+        "100",
+        "100",
+        "100",
+        "100"
+      ],
+      "round0": null
+    },
+    {
+      "attempt": 6,
+      "latched": {
+        "H": -1
+      },
+      "acq_path": [
+        "011",
+        "100",
+        "100",
+        "000"
+      ],
+      "round0": {
+        "S": "000",
+        "replay_matches_latch": 1
+      },
+      "locked": "00000",
+      "unsteered": "00000",
+      "locked_states": [
+        "001",
+        "001",
+        "001",
+        "001",
+        "001"
+      ],
+      "unsteered_states": [
+        "001",
+        "001",
+        "001",
+        "001",
+        "001"
+      ]
+    },
+    {
+      "attempt": 7,
+      "latched": {
+        "H": -1
+      },
+      "acq_path": [
+        "011",
+        "010",
+        "100",
+        "000"
+      ],
+      "round0": {
+        "S": "000",
+        "replay_matches_latch": 1
+      },
+      "locked": "11100",
+      "unsteered": "00000",
+      "locked_states": [
+        "000",
+        "000",
+        "000",
+        "001",
+        "001"
+      ],
+      "unsteered_states": [
+        "001",
+        "001",
+        "001",
+        "001",
+        "001"
+      ]
+    },
+    {
+      "attempt": 8,
+      "latched": {
+        "C": -1
+      },
+      "acq_path": [
+        "100",
+        "010",
+        "010",
+        "000"
+      ],
+      "round0": {
+        "S": "000",
+        "replay_matches_latch": 1
+      },
+      "locked": "11111",
+      "unsteered": "00000",
+      "locked_states": [
+        "000",
+        "000",
+        "000",
+        "000",
+        "000"
+      ],
+      "unsteered_states": [
+        "100",
+        "100",
+        "100",
+        "100",
+        "100"
+      ]
+    },
+    {
+      "attempt": 9,
+      "latched": {
+        "C": -1
+      },
+      "acq_path": [
+        "011",
+        "011",
+        "101",
+        "000"
+      ],
+      "round0": {
+        "S": "000",
+        "replay_matches_latch": 1
+      },
+      "locked": "11111",
+      "unsteered": "00000",
+      "locked_states": [
+        "000",
+        "000",
+        "000",
+        "000",
+        "000"
+      ],
+      "unsteered_states": [
+        "001",
+        "001",
+        "001",
+        "001",
+        "001"
+      ]
+    },
+    {
+      "attempt": 10,
+      "latched": null,
+      "acq_path": [
+        "111",
+        "010",
+        "010",
+        "100",
+        "100",
+        "100",
+        "100",
+        "100"
+      ],
+      "round0": null
+    },
+    {
+      "attempt": 11,
+      "latched": null,
+      "acq_path": [
+        "011",
+        "011",
+        "100",
+        "100",
+        "100",
+        "100",
+        "010",
+        "100"
+      ],
+      "round0": null
+    },
+    {
+      "attempt": 13,
+      "latched": {
+        "C": -1
+      },
+      "acq_path": [
+        "111",
+        "011",
+        "011",
+        "010",
+        "000"
+      ],
+      "round0": {
+        "S": "000",
+        "replay_matches_latch": 1
+      },
+      "locked": "11111",
+      "unsteered": "00000",
+      "locked_states": [
+        "000",
+        "000",
+        "000",
+        "000",
+        "000"
+      ],
+      "unsteered_states": [
+        "100",
+        "100",
+        "100",
+        "100",
+        "100"
+      ]
+    },
+    {
+      "attempt": 14,
+      "latched": null,
+      "acq_path": [
+        "010",
+        "100",
+        "100",
+        "100",
+        "100",
+        "100",
+        "100",
+        "100"
+      ],
+      "round0": null
+    },
+    {
+      "attempt": 15,
+      "latched": {
+        "C": -1
+      },
+      "acq_path": [
+        "010",
+        "101",
+        "100",
+        "100",
+        "100",
+        "000"
+      ],
+      "round0": {
+        "S": "000",
+        "replay_matches_latch": 1
+      },
+      "locked": "11111",
+      "unsteered": "00000",
+      "locked_states": [
+        "000",
+        "000",
+        "000",
+        "000",
+        "000"
+      ],
+      "unsteered_states": [
+        "100",
+        "100",
+        "100",
+        "100",
+        "100"
+      ]
+    },
+    {
+      "attempt": 16,
+      "latched": {
+        "C": -1
+      },
+      "acq_path": [
+        "111",
+        "011",
+        "100",
+        "101",
+        "100",
+        "100",
+        "101",
+        "000"
+      ],
+      "round0": {
+        "S": "000",
+        "replay_matches_latch": 1
+      },
+      "locked": "10000",
+      "unsteered": "00000",
+      "locked_states": [
+        "000",
+        "100",
+        "100",
+        "100",
+        "100"
+      ],
+      "unsteered_states": [
+        "100",
+        "100",
+        "100",
+        "100",
+        "100"
+      ]
+    },
+    {
+      "attempt": 17,
+      "latched": null,
+      "acq_path": [
+        "111",
+        "010",
+        "001",
+        "001",
+        "100",
+        "100",
+        "100",
+        "100"
+      ],
+      "round0": null
+    }
+  ]
+}

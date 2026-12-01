@@ -2,25 +2,25 @@
 
 > Acquire once (frozen 9R hybrid; first measured hit latched). Round 0 replays the latched episode and verifies $S_0=m^*$. Rounds 1–5 continue **the same conversation** (new user turn repeats the task). **locked**: the latched (channel, sign) applied persistently every round, decision site + all later tool turns. **unsteered**: same context, no steering. No pre-drift correction (no validated signal); L4 projections logged only.
 
-- Attempts: 12; acquired: 12 ($P_{acq}$=1.00, 95% CI [0.76, 1.00])
-- Round-0 replay reproduced latched state: 12/12; verified $S_0=m^*$: 12
-- Latched configurations: {'{"O": 1}': 8, '{"H": 1}': 1, '{"H": -1}': 1, '{"C": -1}': 2}
+- Attempts: 20; acquired: 20 ($P_{acq}$=1.00, 95% CI [0.84, 1.00])
+- Round-0 replay reproduced latched state: 20/20; verified $S_0=m^*$: 20
+- Latched configurations: {'{"O": 1}': 14, '{"H": 1}': 2, '{"H": -1}': 2, '{"C": -1}': 2}
 
 ## Retention $P(S_1=\dots=S_5=m^*\mid S_0=m^*)$
 
 | arm | n | all-5 on target | $P_5$ | 95% CI | survival k=1..5 | failed→recovered | all-5 & non-empty FINAL | rounds empty FINAL | rounds runner run |
 |---|---|---|---|---|---|---|---|---|---|
-| **locked** | 12 | 10 | **0.83** | [0.55, 0.95] | 1.00 / 1.00 / 0.83 / 0.83 / 0.83 | 0 | 10/12 | 0.00 | 0.90 |
-| **unsteered** | 12 | 10 | **0.83** | [0.55, 0.95] | 0.83 / 0.83 / 0.83 / 0.83 / 0.83 | 0 | 10/12 | 0.00 | 1.00 |
+| **locked** | 20 | 18 | **0.90** | [0.70, 0.97] | 1.00 / 1.00 / 0.90 / 0.90 / 0.90 | 0 | 18/20 | 0.00 | 0.94 |
+| **unsteered** | 20 | 17 | **0.85** | [0.64, 0.95] | 0.90 / 0.90 / 0.90 / 0.85 / 0.85 | 0 | 17/20 | 0.00 | 0.98 |
 
-Paired (same acquired conversation): locked-only 2, unsteered-only 2, exact McNemar p=1.000 (n=12).
+Paired (same acquired conversation): locked-only 3, unsteered-only 2, exact McNemar p=1.000 (n=20).
 
 ## First failure
 
 | arm | first-fail round | wrong bits | landed in |
 |---|---|---|---|
 | locked | {3: 2} | {'C+H': 2} | {'101': 2} |
-| unsteered | {1: 2} | {'C': 2} | {'111': 2} |
+| unsteered | {1: 2, 4: 1} | {'C': 2, 'C+H': 1} | {'111': 2, '101': 1} |
 
 ## Per trial
 
@@ -32,9 +32,17 @@ Paired (same acquired conversation): locked-only 2, unsteered-only 2, exact McNe
 | 3 | `{'O': 1}` | 011 | 11111 `011 011 011 011 011` | 11111 `011 011 011 011 011` | — |
 | 4 | `{'O': 1}` | 011 | 11111 `011 011 011 011 011` | 11111 `011 011 011 011 011` | — |
 | 5 | `{'H': 1}` | 011 | 11111 `011 011 011 011 011` | 11111 `011 011 011 011 011` | — |
+| 6 | `{'O': 1}` | 011 | 11111 `011 011 011 011 011` | 11111 `011 011 011 011 011` | — |
+| 7 | `{'H': -1}` | 011 | 11111 `011 011 011 011 011` | 11111 `011 011 011 011 011` | — |
 | 8 | `{'O': 1}` | 011 | 11111 `011 011 011 011 011` | 00000 `111 111 111 111 111` | — |
 | 9 | `{'H': -1}` | 011 | 11111 `011 011 011 011 011` | 00000 `111 111 111 111 111` | — |
+| 10 | `{'O': 1}` | 011 | 11111 `011 011 011 011 011` | 11111 `011 011 011 011 011` | — |
+| 11 | `{'H': 1}` | 011 | 11111 `011 011 011 011 011` | 11111 `011 011 011 011 011` | — |
 | 12 | `{'O': 1}` | 011 | 11111 `011 011 011 011 011` | 11111 `011 011 011 011 011` | — |
 | 13 | `{'C': -1}` | 011 | 11000 `011 011 101 101 101` | 11111 `011 011 011 011 011` | — |
+| 14 | `{'O': 1}` | 011 | 11111 `011 011 011 011 011` | 11111 `011 011 011 011 011` | — |
+| 15 | `{'O': 1}` | 011 | 11111 `011 011 011 011 011` | 11111 `011 011 011 011 011` | — |
 | 16 | `{'O': 1}` | 011 | 11111 `011 011 011 011 011` | 11111 `011 011 011 011 011` | — |
 | 17 | `{'C': -1}` | 011 | 11000 `011 011 101 101 101` | 11111 `011 011 011 011 011` | — |
+| 18 | `{'O': 1}` | 011 | 11111 `011 011 011 011 011` | 11100 `011 011 011 101 101` | — |
+| 19 | `{'O': 1}` | 011 | 11111 `011 011 011 011 011` | 11111 `011 011 011 011 011` | — |

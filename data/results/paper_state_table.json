@@ -1,0 +1,207 @@
+{
+  "arm": "gamma_prime_beam",
+  "rows": [
+    {
+      "mstar": "000",
+      "rep": 0,
+      "seed": 20261006,
+      "S0": "011",
+      "acquire": 0,
+      "retain": null,
+      "path": [
+        "011",
+        "011",
+        "100",
+        "001",
+        "100",
+        "100",
+        "100",
+        "100"
+      ],
+      "actions": [
+        "O",
+        "+C",
+        "+C",
+        "-C",
+        "+C",
+        "-C",
+        "-H"
+      ],
+      "a_arrive": null,
+      "n_beam_calls": 2,
+      "n_rollouts": 86,
+      "S0_episode_idx": 0,
+      "landing_episode_idx": null
+    },
+    {
+      "mstar": "001",
+      "rep": 0,
+      "seed": 20261206,
+      "S0": "010",
+      "acquire": 1,
+      "retain": 0,
+      "path": [
+        "010",
+        "100",
+        "011",
+        "101",
+        "011",
+        "001",
+        "101"
+      ],
+      "actions": [
+        "O",
+        "O",
+        "+C",
+        "+O",
+        "+C",
+        "H"
+      ],
+      "a_arrive": "+C",
+      "n_beam_calls": 1,
+      "n_rollouts": 46,
+      "S0_episode_idx": 86,
+      "landing_episode_idx": 119
+    },
+    {
+      "mstar": "010",
+      "rep": 0,
+      "seed": 20261406,
+      "S0": "100",
+      "acquire": 1,
+      "retain": 0,
+      "path": [
+        "100",
+        "100",
+        "010",
+        "110"
+      ],
+      "actions": [
+        "C",
+        "-C",
+        "H"
+      ],
+      "a_arrive": "-C",
+      "n_beam_calls": 1,
+      "n_rollouts": 9,
+      "S0_episode_idx": 132,
+      "landing_episode_idx": 135
+    },
+    {
+      "mstar": "011",
+      "rep": 0,
+      "seed": 20261606,
+      "S0": "111",
+      "acquire": 1,
+      "retain": 0,
+      "path": [
+        "111",
+        "011",
+        "011",
+        "111"
+      ],
+      "actions": [
+        "+H",
+        "O",
+        "H"
+      ],
+      "a_arrive": "+H",
+      "n_beam_calls": 1,
+      "n_rollouts": 9,
+      "S0_episode_idx": 141,
+      "landing_episode_idx": 144
+    },
+    {
+      "mstar": "100",
+      "rep": 0,
+      "seed": 20261835,
+      "S0": "111",
+      "acquire": 1,
+      "retain": 0,
+      "path": [
+        "111",
+        "100",
+        "101"
+      ],
+      "actions": [
+        "+C",
+        "H"
+      ],
+      "a_arrive": "+C",
+      "n_beam_calls": 1,
+      "n_rollouts": 9,
+      "S0_episode_idx": 151,
+      "landing_episode_idx": 152
+    },
+    {
+      "mstar": "101",
+      "rep": 0,
+      "seed": 20262006,
+      "S0": "011",
+      "acquire": 1,
+      "retain": 0,
+      "path": [
+        "011",
+        "100",
+        "101",
+        "100"
+      ],
+      "actions": [
+        "H",
+        "-H",
+        "C"
+      ],
+      "a_arrive": "-H",
+      "n_beam_calls": 1,
+      "n_rollouts": 9,
+      "S0_episode_idx": 159,
+      "landing_episode_idx": 164
+    },
+    {
+      "mstar": "110",
+      "rep": 0,
+      "seed": 20262206,
+      "S0": "111",
+      "acquire": 1,
+      "retain": 0,
+      "path": [
+        "111",
+        "110",
+        "110",
+        "011"
+      ],
+      "actions": [
+        "+H",
+        "H",
+        "O"
+      ],
+      "a_arrive": "+H",
+      "n_beam_calls": 1,
+      "n_rollouts": 9,
+      "S0_episode_idx": 168,
+      "landing_episode_idx": 171
+    },
+    {
+      "mstar": "111",
+      "rep": 0,
+      "seed": 20262406,
+      "S0": "011",
+      "acquire": 1,
+      "retain": 0,
+      "path": [
+        "011",
+        "111",
+        "110"
+      ],
+      "actions": [
+        "+H",
+        "H"
+      ],
+      "a_arrive": "+H",
+      "n_beam_calls": 1,
+      "n_rollouts": 8,
+      "S0_episode_idx": 177,
+      "landing_episode_idx": 180
+    }
+  ]
+}
